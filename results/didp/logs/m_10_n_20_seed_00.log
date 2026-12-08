@@ -1,0 +1,11 @@
+solver: DIDP (DyPDL / CABS)
+instance: m_10_n_20_seed_00.txt
+m: 10
+n: 20
+status: Feasible
+proven: False
+obj: 4141
+bound: 2394
+gap: 0.42187877324317796
+time_s: 604.181885874
+note: feasible

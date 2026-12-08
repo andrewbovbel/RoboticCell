@@ -1,0 +1,14 @@
+solver: IBM CP Optimizer
+instance: m_06_n_06_seed_00.txt
+m: 6
+n: 6
+status: Optimal
+proven: True
+obj: 1111
+bound: 1111.0
+gap: 0.0
+time_s: 0.8
+branches: 31949
+fails: 29153
+n_solutions: 15
+note: proven

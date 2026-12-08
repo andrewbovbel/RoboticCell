@@ -1,0 +1,11 @@
+solver: DIDP (DyPDL / CABS)
+instance: m_04_n_16_seed_00.txt
+m: 4
+n: 16
+status: Optimal
+proven: True
+obj: 2563
+bound: 2563
+gap: 0.0
+time_s: 0.008343375
+note: proven

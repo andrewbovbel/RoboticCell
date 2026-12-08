@@ -1,0 +1,14 @@
+solver: IBM CP Optimizer
+instance: m_10_n_24_seed_00.txt
+m: 10
+n: 24
+status: Feasible
+proven: False
+obj: 4526
+bound: 3603.0
+gap: 0.203933
+time_s: 600.08
+branches: 1032461
+fails: 676330
+n_solutions: 122
+note: feasible

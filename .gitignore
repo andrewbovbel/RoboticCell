@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+*.zip
+DP_for_RCP_with_a_fixed_job_processing_order/

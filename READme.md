@@ -1,1 +1,71 @@
-https://pdf.sciencedirectassets.com/271700/AIP/1-s2.0-S037722172600754X/main.pdf?X-Amz-Security-Token=IQoJb3JpZ2luX2VjEL7%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLWVhc3QtMSJIMEYCIQDaEd4qomnNi9PwAtDOVVOqyo4jHjBDSqBFLKwdrqkhYQIhAPs%2B%2FR2E3RAGH1YZfFF8qwq20KME74UgTdLRWcgu4kF0KrsFCIf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEQBRoMMDU5MDAzNTQ2ODY1Igw7a2FBaJa%2BDG2S5b4qjwWzEfZWYCedMMvpc2cVZ7iFV5GGAzotCsxFKWbmz8THc412f0EnBd4%2Bt4%2BgzX8eVuU3CfStnD%2BlO28wcBXCR8mzScfPeUqimyL52THxRV7t%2BI86JKt4S078INu%2BtWYXCtHZioSAL4%2F6yJ%2FdiT4FcV7jJesaDR0lrsyUmj6HR4Ry8s1AAOUdTMIBHIpEbPVAej%2BIOogpsUMuLOSsLdtGgEKqpWXWZglQjlXXal7yBafIX8xJD39gsmhxoOh1VvHeDi3YoLkGNH1ei5fkfiAWu%2FrWhDf2J9Mm1VDmcpgug4TV70HKJC8b0wyaQ72k2aZFIZjB%2FLC2boVJ5Sb9iChgfqxEwvo2bGEy9ce3PoP4PoUE13gvrDjLZoMRHHcQu6%2B88fE2qI%2FI%2FjgCPs27t0x6VGXGRX0%2FJkhfys0MclyhS290w4oawhfRyAzM2LNGtnZyToP0RXF3OVzuq2hvLeR6lm8c05HlVKainbhkfaAnfv%2FFaOtl9GZAM44HwcZUkknUio1ViJpUQf330x6IyAz89aQlr0dxVvHsrUfc1O7lQm2BvcjeOj%2FqeLmzGbhC%2Fk8JlrbQhPMwi%2FUUrfrxlCA9MTJZ1diu0OEyxtJYWbQVN2AJb5FMJomkxKiW%2FlCiDXMkNd%2BzUqC9py50VKz4Kg71Nk1byy4FXjKxOVZoKPcqC1OHcduzxSwL8yytJ%2Bl0EmtM2VYSu7aTl3UtAhDmlG74pj7YBjTEhF%2BTdnUAD64OAme490cnif%2FC5q0qefwlCMRw2%2FJmg%2FKQR%2BR4AdRIJJlsrgxcTz9WnMFL%2B%2F0Hu24lew1%2F4uBunfvXiUd0xxJgvWRk1TlR7kCvRDf%2Bgzb%2FhH3eRnaTBBTtmq2o5YydPiREZ8aoMNGCpNcGOrABNW9%2FpjfIiE12fl8oZmBPigPDYZM3CRKaJjU02fnwSh2e9R0sMB5LL%2BJdBtfNMDlr1s3tr1XqKad7DuEmR8B%2BCVZxKnRhLPc8k%2BhbwiuoZrmCHjEP7GqWVXY1E6hc0qRkZuGZOem6s4Szaj8jlYIfN3%2F7ImCHiPWCMBeG2NcTR8xEjbLEZyfVpWAVxin11TTJQiZUw7094DIRJFP7f0jOjQBjxC5tAj9do7vk%2BQfJvec%3D&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20261102T223711Z&X-Amz-SignedHeaders=host&X-Amz-Expires=300&X-Amz-Credential=ASIAQ3PHCVTY5T544B7A%2F20261102%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Signature=9835b58e9a0903cdde50983bf77318ce6356b13ee1ce80b08dcf37ce4c1af172&hash=0bd6c583cc6908df2798678d4994b680ee59fa04abf7fd6cac892d45eadb7ea3&host=68042c943591013ac2b2430a89b270f6af2c76d8dfd086a07176afe7c76c2c61&pii=S037722172600754X&tid=spdf-19676c60-b41a-4483-b55c-629a8408c6c0&sid=dc5195c25f683449f98ba42-fc58503802f2gxrqa&type=client&tsoh=d3d3LnNjaWVuY2VkaXJlY3QuY29t&rh=d3d3LnNjaWVuY2VkaXJlY3QuY29t&ua=190e005451595c075b5c&rr=a5469f53e946ab04&cc=ca
+# Robotic Cell Problem — CP and DIDP
+
+This repository contains constraint programming (IBM CP Optimizer) and
+domain-independent dynamic programming (DyPDL / CABS) models for the robotic
+cell problem with a fixed job order. Results are compared with the specialized
+DP algorithm of Minoli and Righini.
+
+## Code organization
+
+**`models/`** — solver implementations.
+
+- `models/cp/robotic_cell_cp.py` — CP Optimizer interval model  
+- `models/cp/run_cp.py` — runs CP on selected instances and writes results  
+- `models/cp/plot_cactus.py` — cactus plot comparing CP, DIDP, and published DP  
+- `models/didp/robotic_cell_didp.py` — DyPDL / DIDP model  
+- `models/didp/run_didp.py` — runs DIDP and writes results  
+
+**`instance/`** — problem data.
+
+- `paper_sample_instance.txt` — toy instance from the paper  
+- `instance_reader.py` — shared instance parser  
+- `benchmarks/` — D1 instances used in our runs, plus the authors’ published
+  DP result CSVs (full datasets:
+  [Minoli & Righini](https://github.com/alessandro-minoli/DP_for_RCP_with_a_fixed_job_processing_order))
+
+Our experiments use dataset D1, seed_00 only, with
+\(m \in \{4,6,8,10,12,14\}\) and \(n \in \{4,6,\ldots,30\}\) (84 instances).
+Those 84 files are checked in under `instance/benchmarks/dataset_D1/`.
+
+Instance format (same as the authors’ repository):
+
+```
+m
+n
+processing times (m rows × n columns)
+travel times ((m+2) × (m+2), including source and sink)
+```
+
+**`results/`** — raw output from the solvers.
+
+- `results/cp/` and `results/didp/` each contain a summary CSV, a `logs/`
+  directory (one log file per instance), and a `plots/` directory for the
+  split plots  
+- `results/plots/` contains the cactus comparison plot  
+
+CP and DIDP were run with a 600-second time limit on a MacBook Air (M2, 16 GB).
+DP times used in the comparison are the published values and were obtained on
+different hardware.
+
+## Setup
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+IBM CPLEX Studio / CP Optimizer is required for the CP model.
+
+## Running experiments
+
+```bash
+.venv/bin/python models/cp/run_cp.py 600 --m 4,6,8,10,12,14
+.venv/bin/python models/didp/run_didp.py 600 --m 4,6,8,10,12,14
+
+# rebuild plots from existing CSVs
+.venv/bin/python models/cp/run_cp.py 600 --m 4,6,8,10,12,14 --plot-only
+.venv/bin/python models/didp/run_didp.py 600 --m 4,6,8,10,12,14 --plot-only
+
+.venv/bin/python models/cp/plot_cactus.py
+```
